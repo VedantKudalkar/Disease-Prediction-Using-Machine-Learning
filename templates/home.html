@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>⚚️ Disease Prediction System</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">MedPredict</a>
+      <ul class="nav-menu">
+        <li><a href="#about-heading"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="#prediction-heading"><i class="fas fa-diagnoses"></i> Prediction</a></li>
+        <li><a href="#who-heading"><i class="fas fa-globe"></i> WHO Updates</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>DISEASE PREDICTION SYSTEM</h1>
+      <p>Advanced AI-powered health diagnostics at your fingertips</p>
+    </div>
+  </section>
+
+  <section id="about-heading" class="section-heading-wrapper">
+    <h2 class="section-heading">About Our System</h2>
+  </section>
+
+  <section id="about" class="section about-section">
+    <div class="about-container">
+      <p class="about-intro">
+        Discover how our advanced system analyzes your symptoms for accurate disease predictions.
+      </p>
+      <div class="about-cards">
+        <div class="about-card card">
+          <i class="fas fa-robot about-card-icon"></i>
+          <h3>AI-Powered Analysis</h3>
+          <p>Uses machine learning algorithms to map symptoms to diseases.</p>
+        </div>
+        <div class="about-card card">
+          <i class="fas fa-lock about-card-icon"></i>
+          <h3>Secure & Private</h3>
+          <p>Encrypted data ensures confidentiality of personal health info.</p>
+        </div>
+        <div class="about-card card">
+          <i class="fas fa-database about-card-icon"></i>
+          <h3>Updated Medical Database</h3>
+          <p>Incorporates latest research for reliable diagnostic information.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="prediction-heading" class="section-heading-wrapper">
+    <h2 class="section-heading">Symptom Analysis</h2>
+  </section>
+
+  <section id="prediction" class="section prediction-section">
+    <div class="container">
+      <!-- Prediction Card -->
+      <div class="prediction-card">
+        <div class="input-group">
+          <label for="num-symptoms">Number of Symptoms:</label>
+          <input type="number" id="num-symptoms" min="1" placeholder="Enter 1 to 10" />
+          <button id="generate-symptoms" class="btn btn-primary">
+            <i class="fas fa-plus"></i> Continue
+          </button>
+        </div>
+
+        <form id="symptom-form" style="display: none;">
+          <div id="symptom-inputs" class="symptom-container"></div>
+          <div id="form-error" class="error-message"></div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-stethoscope"></i> Analyze Symptoms
+          </button>
+        </form>
+      </div>
+
+      <!-- Result Card -->
+      <div id="result-container" class="result-card" style="display: none;">
+        <div id="result"></div>
+
+        <div id="specialist-section" class="specialist-search-section" style="display: none;">
+          <p class="center-text"><strong>First disease is the top match. Need help nearby? Just enter your location.</strong></p>
+          <input type="text" id="location-input" placeholder="Enter your location to find a nearby specialist">
+          <button id="find-specialist-btn" class="btn btn-primary">
+            <i class="fas fa-user-md"></i> Find Specialist
+          </button>
+          <div id="specialist-output"></div>
+        </div>
+
+        <button id="start-over" class="btn btn-secondary">
+          <i class="fas fa-redo"></i> New Diagnosis
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="who-heading" class="section-heading-wrapper">
+  <h2 class="section-heading">WHO Pandemic Information</h2>
+</section>
+
+<section id="who" class="section who-section">
+  <div class="disease-list">
+    
+    <div class="disease-card">
+      <img src="{% static 'images/covid19.png' %}" alt="COVID-19" class="disease-image" />
+      <div class="disease-content">
+        <h3 class="predicted-disease">COVID-19 Pandemic</h3>
+        <p>Global pandemic caused by the SARS-CoV-2 virus, affecting respiratory health.</p>
+        <a href="https://en.wikipedia.org/wiki/COVID-19_pandemic" class="wikipedia-link" target="_blank">Learn More</a>
+      </div>
+    </div>
+
+    <div class="disease-card">
+      <img src="{% static 'images/spanish_flu.png' %}" alt="Spanish Flu" class="disease-image" />
+      <div class="disease-content">
+        <h3 class="predicted-disease">Spanish Flu (1918)</h3>
+        <p>Severe influenza pandemic of 1918 caused by the H1N1 influenza virus.</p>
+        <a href="https://en.wikipedia.org/wiki/Spanish_flu" class="wikipedia-link" target="_blank">Learn More</a>
+      </div>
+    </div>
+
+    <div class="disease-card">
+      <img src="{% static 'images/hiv_aids.png' %}" alt="HIV/AIDS" class="disease-image" />
+      <div class="disease-content">
+        <h3 class="predicted-disease">HIV/AIDS Pandemic</h3>
+        <p>Global pandemic caused by the Human Immunodeficiency Virus (HIV).</p>
+        <a href="https://en.wikipedia.org/wiki/HIV/AIDS" class="wikipedia-link" target="_blank">Learn More</a>
+      </div>
+    </div>
+
+    <div class="disease-card">
+      <img src="{% static 'images/swine_flu.png' %}" alt="Swine Flu" class="disease-image" />
+      <div class="disease-content">
+        <h3 class="predicted-disease">Swine Flu (2009)</h3>
+        <p>Pandemic caused by a novel strain of the H1N1 influenza virus.</p>
+        <a href="https://en.wikipedia.org/wiki/2009_swine_flu_pandemic" class="wikipedia-link" target="_blank">Learn More</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <script src="{% static 'js/script.js' %}"></script>
+</body>
+</html>

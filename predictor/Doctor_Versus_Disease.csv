@@ -1,0 +1,123 @@
+Disease,Specialist
+Drug Reaction,Allergist
+Allergy,Allergist
+Hypertension ,Cardiologist
+Heart attack,Cardiologist
+Psoriasis,Dermatologist
+Chicken pox,Dermatologist
+Acne,Dermatologist
+Impetigo,Dermatologist
+Fungal infection,Dermatologist
+Hypothyroidism,Endocrinologist
+Diabetes ,Endocrinologist
+Hypoglycemia,Endocrinologist
+Hyperthyroidism,Endocrinologist
+GERD,Gastroenterologist
+Peptic ulcer diseae,Gastroenterologist
+Jaundice,Gastroenterologist
+Dimorphic hemmorhoids(piles),Gastroenterologist 
+Gastroenteritis,Gastroenterologist
+Urinary tract infection,Gynecologist
+Chronic cholestasis,Hepatologist
+hepatitis A,Hepatologist
+Hepatitis B,hepatologist
+Hepatitis C,Hepatologist
+Hepatitis E,Hepatologist
+Hepatitis D,Hepatologist
+Alcoholic hepatitis,Hepatologist
+Malaria,Internal Medcine
+Dengue,Internal Medcine
+Migraine,Neurologist
+Cervical spondylosis,Neurologist
+Paralysis (brain hemorrhage),Neurologist
+AIDS,Osteopathic
+(vertigo) Paroymsal  Positional Vertigo,Otolaryngologist
+Common Cold,Otolaryngologist
+Typhoid,Pediatrician
+Varicose veins,Phlebologist
+Bronchial Asthma,Pulmonologist
+Pneumonia,Pulmonologist
+Osteoarthristis,Rheumatologists
+Arthritis,Rheumatologists
+Tuberculosis,Tuberculosis
+Tension Headache,Neurologist / General Physician
+Eye Allergy,Dermatologist
+Sleep Deprivation,General Physician / Internal Medicine
+Constipation,Gastroenterologist
+Mild Sunburn,Dermatologist / Ophthalmologist
+Vitamin D Deficiency,General Physician
+Gas/Flatulence,Gastroenterologist
+Overeating,Gastroenterologist
+Eye Strain,Ophthalmologist
+Stress Fatigue,Physiotherapist / General Physician
+Computer Vision Syndrome,Ophthalmologist
+Caffeine Withdrawal,Neurologist / General Physician
+Dry Eyes,Dermatologist / Ophthalmologist
+Jet Lag,General Physician / Internal Medicine
+Lack of Exercise,General Physician / Internal Medicine
+Hangover,Neurologist / General Physician
+Caffeine Overdose,Gastroenterologist
+Mild Heat Exhaustion,ENT / Neurologist
+Sinusitis,Neurologist / General Physician
+Motion Sickness,Gastroenterologist
+Early Pregnancy,Gastroenterologist
+Mild Anxiety,Psychiatrist
+Indigestion,Gastroenterologist
+Common Cold,Pulmonologist / General Physician
+Low Blood Sugar,Endocrinologist
+Dehydration,Neurologist / General Physician
+Overhydration,Gastroenterologist
+Mild Food Poisoning,Gastroenterologist
+Mild Flu,General Physician / Infectious Disease
+Seasonal Allergy,ENT / Allergist
+Sinus Headache,Neurologist / General Physician
+Mild Muscle Cramps,Orthopedist
+Mild Back Strain,Orthopedist / Physiotherapist
+Mild Sore Throat,ENT
+Mild Eye Redness,Dermatologist
+Mild Vertigo,ENT / Neurologist
+Mild Cold Sores,Neurologist
+Mild Acne,Dermatologist
+Mild Swimmer's Ear,ENT
+Mild Dehydration,Endocrinologist
+Mild Laryngitis,ENT
+Mild Allergic Rhinitis,ENT / Allergist
+Mild Gastrointestinal Gas,Gastroenterologist
+Mild Hangover,Neurologist / General Physician
+Mild Jet Lag,General Physician / Internal Medicine
+Mild Heat Rash,Dermatologist
+Mild Chapped Lips,Dermatologist
+Mild Planar Fissures,Proctologist
+Mild Athlete's Foot,General Physician
+Mild Seasonal Flu,General Physician / Infectious Disease
+Mild Viral Rash,Dermatologist
+Mild Insomnia,Psychiatrist / Neurologist
+Mild Heartburn,Cardiologist / Gastroenterologist
+Dry Scalp,Dermatologist
+Mild Nosebleed,General Physician
+Minor Cut,Proctologist / General Physician
+Mild Anemia,General Physician / Internal Medicine
+Mild Motion Fatigue,General Physician
+Mild Nausea,Gastroenterologist
+Early Cold,ENT
+Mild Diarrhea,General Physician
+Mild Bruise,Dermatologist
+Mild Rash,Dermatologist / Ophthalmologist
+Mild Fever,General Physician
+Mild UTI,Urologist
+Mild Earwax Blockage,ENT
+Mild Tooth Sensitivity,Dentist
+Mild Cold Fingers,Neurologist / General Physician
+Mild Neck Stiffness,General Physician
+Mild Eye Fatigue,Ophthalmologist
+Mild Jaw Pain,Dentist
+Mild Throat Irritation,General Physician
+Mild Leg Cramps,General Physician
+Mild Shoulder Pain,General Physician
+Mild Bug Bite,Dermatologist
+Mild Sneezing,ENT / Allergist
+Mild Tongue Bite,Dentist
+Mild Itchy Palms,Dermatologist
+Mild Body Ache,General Physician
+Mild Disorientation,General Physician
+Mild Numbness,Neurologist
